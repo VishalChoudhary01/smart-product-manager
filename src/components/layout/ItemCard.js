@@ -60,7 +60,7 @@ export default function ItemCard({ item, onTogglePurchased, onEdit, onDelete }) 
               <>
                 <span className="text-xs text-text-secondary">
                   Cheapest Source:{" "}
-                  <span className="font-bold text-text-primary">{cheapest.store}</span> ($
+                  <span className="font-bold text-text-primary">{cheapest.store}</span> (₹
                   {Number(cheapest.price || 0).toFixed(2)})
                 </span>
                 {cheapest.url && (
@@ -92,7 +92,7 @@ export default function ItemCard({ item, onTogglePurchased, onEdit, onDelete }) 
               item.isPurchased ? "text-text-secondary/70 font-semibold" : "text-primary dark:text-indigo-300"
             }`}
           >
-            $
+            ₹
             {total.toLocaleString(undefined, {
               minimumFractionDigits: 2,
               maximumFractionDigits: 2,
