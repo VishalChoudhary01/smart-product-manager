@@ -160,7 +160,7 @@ export default function ListDetails() {
               {list.name}
             </h1>
             <p className="text-xs sm:text-sm text-text-secondary mt-1">
-              Estimated Total: <span className="font-extrabold text-primary">${totalCost.toFixed(2)}</span>
+              Estimated Total: <span className="font-extrabold text-primary">₹{totalCost.toFixed(2)}</span>
               {" • "}
               Items: {totalCount} ({pendingCount} pending, {purchasedCount} purchased)
             </p>

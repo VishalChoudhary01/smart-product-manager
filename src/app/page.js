@@ -138,7 +138,7 @@ export default function Dashboard() {
         />
         <StatsCard
           title="Total Est. Cost"
-          value={`$${totalEstimatedCost.toLocaleString(undefined, {
+          value={`₹${totalEstimatedCost.toLocaleString(undefined, {
             minimumFractionDigits: 2,
             maximumFractionDigits: 2,
           })}`}

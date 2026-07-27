@@ -89,7 +89,7 @@ export default function ListCard({
               Est. Total Cost
             </span>
             <span className="text-sm font-black text-text-primary mt-1 truncate">
-              $
+              ₹
               {estimatedCost.toLocaleString(undefined, {
                 minimumFractionDigits: 2,
                 maximumFractionDigits: 2,

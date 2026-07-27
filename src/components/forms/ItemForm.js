@@ -220,7 +220,7 @@ export default function ItemForm({
 
         {priceSources.length === 0 ? (
           <p className="text-xs text-text-secondary text-center py-4 bg-slate-50 dark:bg-slate-800/25 rounded-xl border border-dashed border-border select-none">
-            No stores added yet. Default price will be $0.00.
+            No stores added yet. Default price will be ₹0.00.
           </p>
         ) : (
           <div className="flex flex-col gap-3 max-h-[220px] overflow-y-auto pr-1">
@@ -262,7 +262,7 @@ export default function ItemForm({
                   <div className="flex flex-col">
                     <input
                       type="text"
-                      placeholder="Price ($)"
+                      placeholder="Price (₹)"
                       value={src.price}
                       onChange={(e) => handleSourceChange(index, "price", e.target.value)}
                       className={`px-2.5 py-1.5 text-xs bg-surface border rounded-lg text-text-primary focus:outline-none ${
